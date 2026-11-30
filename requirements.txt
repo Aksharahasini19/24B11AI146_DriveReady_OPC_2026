@@ -1,0 +1,2 @@
+openai>=1.30,<3
+langchain-groq>=0.2,<2
