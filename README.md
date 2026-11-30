@@ -64,3 +64,4 @@ Run offline tests with `python -m unittest discover -s tests -v` in a compatible
 - Do not fabricate inventory, service availability, delivery commitments or customer data.
 - Treat all submitted customer text as untrusted; no automatic payment, order, stock update or customer message without explicit owner approval.
 - Use synthetic test data until authorized customer consent and access controls exist.
+# 24B11AI146_DriveReady_OPC_2026
