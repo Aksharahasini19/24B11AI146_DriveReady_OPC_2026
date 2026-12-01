@@ -1,0 +1,6 @@
+message,expected_json
+"Hi I'm Demo Anu, please draft 2 cotton kurtis for next Saturday, not urgent.","{""customer_name"":""Demo Anu"",""item"":""cotton kurti"",""qty"":2,""requested_date"":""next Saturday"",""urgent"":false,""notes"":""""}"
+"Demo Meena here need 1 silk scarf for 10 Dec, urgent, gift wrap.","{""customer_name"":""Demo Meena"",""item"":""silk scarf"",""qty"":1,""requested_date"":""10 Dec"",""urgent"":true,""notes"":""gift wrap""}"
+"Hello, I am Demo Ravi. Draft 3 linen dupattas for Friday; not urgent.","{""customer_name"":""Demo Ravi"",""item"":""linen dupatta"",""qty"":3,""requested_date"":""Friday"",""urgent"":false,""notes"":""""}"
+"I'm Demo Kiran, need 2 basic blouse stitching requests for 15 Dec, urgent, peach thread.","{""customer_name"":""Demo Kiran"",""item"":""basic blouse stitching"",""qty"":2,""requested_date"":""15 Dec"",""urgent"":true,""notes"":""peach thread""}"
+"hey i am Demo Sita, need 1 cotton kurti on 24 Dec, normal please.","{""customer_name"":""Demo Sita"",""item"":""cotton kurti"",""qty"":1,""requested_date"":""24 Dec"",""urgent"":false,""notes"":""""}"
