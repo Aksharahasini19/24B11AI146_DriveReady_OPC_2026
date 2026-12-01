@@ -9,7 +9,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_core.messages import HumanMessage, AIMessage
 from langchain.agents import create_agent
 
-MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash-lite")
 CATALOGUE = {"cotton kurti": 799, "linen dupatta": 399, "silk scarf": 599}
 SYSTEM = """ROLE: You are Loomora AI, a friendly fashion boutique learning assistant.
 FACTS: Loomora is a fictional boutique prototype. The synthetic demo catalogue has cotton kurti ₹799, linen dupatta ₹399, silk scarf ₹599. Blouse stitching starts at ₹499, subject to design. A 72-hour notice is requested for custom work. Alterations require inspection. No real inventory, orders, shipping, or payment system is connected.
