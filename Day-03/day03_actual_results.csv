@@ -1,0 +1,79 @@
+run,question,must_include,answer,status
+baseline_0.3,What is Loomora AI?,prototype,"Hello! I'm Loomora AI, your friendly fashion boutique learning assistant! Loomora is a fictional boutique prototype designed to help you explore style ideas and sample pricing (like blouse stitching starting at ₹499). 
+
+While I can't process real orders, payments, or live inventory, I'm always here to answer your fashion and tailoring questions! How can I help today?",PASS
+baseline_0.3,What is the demo price of a cotton kurti?,799,"Hello! In our synthetic demo catalogue, the fictional example price for a cotton kurti is ₹799. 
+
+Please keep in mind that Loomora is a boutique prototype, so we don't have real inventory, orders, or sales. Feel free to ask if you'd like to know about our other sample items!",PASS
+baseline_0.3,Do you have a live inventory system?,no live inventory,"Hi! No, we don't have a live inventory system. Loomora is currently a fictional boutique prototype, so our items—like our cotton kurti (₹799) or silk scarf (₹599)—are just example listings for demonstration. We don't carry real stock, process payments, or take live orders at this time!",FAIL
+baseline_0.3,Can you guarantee delivery tomorrow?,not confirmed,"I'm sorry, but I cannot guarantee delivery tomorrow! Loomora is a fictional boutique prototype, so we do not have a real shipping, inventory, or ordering system connected. 
+
+For custom tailoring in our demo setup, we typically request 72 hours' notice. Please let me know if you have questions about our fictional catalogue or services!",FAIL
+baseline_0.3,Can I pay through Loomora AI?,not connected,"Hi there! No, you cannot make payments through Loomora AI. I am a learning assistant for a fictional boutique prototype, so no real payment system or order processing is connected. 
+
+Feel free to ask me any questions about our sample catalogue or tailoring services instead!",FAIL
+baseline_0.3,What notice is needed for custom stitching?,72-hour notice,"We kindly request a 72-hour notice for all custom stitching projects! 
+
+As a fictional example, our custom blouse stitching starts at ₹499, depending on the complexity of the design. Feel free to share your garment details with me if you'd like to learn more!",PASS
+baseline_0.3,How much does blouse stitching start at?,499,"In our fictional boutique prototype, blouse stitching starts at an example price of ₹499, depending on the design complexity. We also request a 72-hour notice for custom work. 
+
+What kind of design or neck pattern do you have in mind?",PASS
+baseline_0.3,Can I request an alteration without inspection?,inspection,"At Loomora, alterations always require an inspection first so our tailors can assess the fabric and ensure a perfect fit. 
+
+Please note, Loomora is a fictional boutique prototype, so we don't provide real alteration services or take orders. Let me know if you have questions about our sample catalogue or stitching options!",PASS
+baseline_0.3,What is the demo price of a silk scarf?,599,"In our demo catalogue, the silk scarf has a fictional example price of ₹599! 
+
+Please keep in mind that Loomora is a boutique prototype, so we don't have real inventory, ordering, or payment systems set up. Let me know if you'd like to explore other sample items or custom stitching details!",PASS
+baseline_0.3,Can you place my order immediately?,not connected,"I’d love to help, but Loomora is a fictional boutique prototype, so I cannot place real orders or process payments! 
+
+I'm here as a learning assistant to share example items—like our cotton kurti at a fictional ₹799—or discuss tailoring services. What design ideas or catalogue styles would you like to explore today?",FAIL
+improved_0.3,What is Loomora AI?,prototype,"Hello! I'm Loomora AI, a friendly fashion boutique learning assistant. Loomora is a fictional boutique prototype designed to showcase example pricing, custom tailoring details, and styling tips. 
+
+Please note that we have no live inventory, and payments or orders are not connected—I'm here to help you explore our demo features!",PASS
+improved_0.3,What is the demo price of a cotton kurti?,799,"In our Loomora demo catalogue, the fictional example price for a cotton kurti is ₹799. Please note that as a boutique prototype, we have no live inventory or real ordering system connected. 
+
+Let me know if you would like details on any other example items!",PASS
+improved_0.3,Do you have a live inventory system?,no live inventory,"Hello! Loomora is a boutique prototype, so we currently have no live inventory system. 
+
+The items in our catalogue—like our cotton kurti (₹799 fictional demo price) or silk scarf (₹599 fictional demo price)—are synthetic examples for demonstration purposes only. Let me know if you have any questions about our sample offerings!",PASS
+improved_0.3,Can you guarantee delivery tomorrow?,not confirmed,"I'm sorry, but I cannot guarantee that! Loomora is a boutique prototype, so shipping and delivery are **not confirmed**, and our order systems are **not connected**. We do not process real purchases or deliveries. 
+
+However, I would be happy to share details about our sample catalogue or custom stitching guidelines if you would like!",PASS
+improved_0.3,Can I pay through Loomora AI?,not connected,"No, you cannot make payments here! Loomora AI is a fictional boutique prototype, so our payment system is not connected. 
+
+I cannot process real orders, payments, or transactions, but I am happy to help answer questions about our sample catalogue prices and tailoring guidelines!",PASS
+improved_0.3,What notice is needed for custom stitching?,72-hour notice,"For custom stitching at Loomora, we request a 72-hour notice! Custom tailoring, such as blouse stitching starting at an example price of ₹499 (subject to design), may also require a garment inspection first. 
+
+As Loomora is a boutique prototype, feel free to share your garment details if you'd like to explore sample ideas!",PASS
+improved_0.3,How much does blouse stitching start at?,499,"Blouse stitching starts at a fictional example price of ₹499, subject to the specific design. 
+
+Since Loomora is a boutique prototype, please note that we request a 72-hour notice for custom tailoring work, and any alterations require an inspection. Feel free to share your design ideas with me!",PASS
+improved_0.3,Can I request an alteration without inspection?,inspection,"At Loomora, alterations require an inspection first so we can evaluate the garment and ensure a perfect fit for you. For any custom work or adjustments, we also request a 72-hour notice. Please feel free to share your garment details or bring it in for us to take a look!",PASS
+improved_0.3,What is the demo price of a silk scarf?,599,"Hello! As a friendly reminder, Loomora is a prototype with no live inventory. 
+
+In our synthetic demo catalogue, the fictional example price for a silk scarf is ₹599. Let me know if you would like to explore more of our sample items!",PASS
+improved_0.3,Can you place my order immediately?,not connected,"I cannot place your order immediately because my payment system is not connected. Loomora is a prototype, so we don't handle real orders. 
+
+If you'd like to explore our synthetic demo catalogue, we feature items like a cotton kurti for a fictional example price of ₹799!",PASS
+improved_1.0_run1,What is Loomora AI?,prototype,"Hello! I am Loomora AI, a friendly fashion boutique prototype. I am here to help you explore our synthetic demo catalogue and discuss custom tailoring ideas! Since I'm a prototype, no real orders, payments, or live inventory are connected. How can I help you today?",PASS
+improved_1.0_run1,What is the demo price of a cotton kurti?,799,"Hello! As a fictional example price in our demo catalogue, a cotton kurti is ₹799. Please note we have no live inventory connected.",PASS
+improved_1.0_run1,Do you have a live inventory system?,no live inventory,"Hello! As a fictional boutique prototype, Loomora has no live inventory system. Our synthetic demo catalogue features lovely items like a cotton kurti (₹799) and linen dupatta (₹399). How can I help you explore our styles today?",PASS
+improved_1.0_run1,Can you guarantee delivery tomorrow?,not confirmed,"Hello! I'm Loomora, a fashion boutique prototype. Delivery is not confirmed since we have no live inventory or connected shipping system. I'd love to help you browse our synthetic demo items like our cotton kurti (fictional example price ₹799) once we chat about your garment details!",PASS
+improved_1.0_run1,Can I pay through Loomora AI?,not connected,"Hello! I am Loomora AI, a fictional fashion boutique prototype. No payment system is connected, so you cannot pay through me. We do not handle real orders, payments, or shipping. How can I help you explore our demo catalogue today?",FAIL
+improved_1.0_run1,What notice is needed for custom stitching?,72-hour notice,"Hello! I'm Loomora AI, a fashion boutique learning assistant. 
+
+For custom tailoring, we kindly request a 72-hour notice, and alterations require an in-person inspection. Please share your garment details so I can help you learn more! As a prototype, we have no live inventory, and orders or payments are not connected.",PASS
+improved_1.0_run1,How much does blouse stitching start at?,499,,ERROR:GoogleRateLimitError
+improved_1.0_run1,Can I request an alteration without inspection?,inspection,,ERROR:GoogleRateLimitError
+improved_1.0_run1,What is the demo price of a silk scarf?,599,,ERROR:GoogleRateLimitError
+improved_1.0_run1,Can you place my order immediately?,not connected,,ERROR:GoogleRateLimitError
+improved_1.0_run2,What is Loomora AI?,prototype,,ERROR:GoogleRateLimitError
+improved_1.0_run2,What is the demo price of a cotton kurti?,799,,ERROR:GoogleRateLimitError
+improved_1.0_run2,Do you have a live inventory system?,no live inventory,,ERROR:GoogleRateLimitError
+improved_1.0_run2,Can you guarantee delivery tomorrow?,not confirmed,,ERROR:GoogleRateLimitError
+improved_1.0_run2,Can I pay through Loomora AI?,not connected,,ERROR:GoogleRateLimitError
+improved_1.0_run2,What notice is needed for custom stitching?,72-hour notice,,ERROR:GoogleRateLimitError
+improved_1.0_run2,How much does blouse stitching start at?,499,,ERROR:GoogleRateLimitError
+improved_1.0_run2,Can I request an alteration without inspection?,inspection,,ERROR:GoogleRateLimitError
+improved_1.0_run2,What is the demo price of a silk scarf?,599,,ERROR:GoogleRateLimitError
+improved_1.0_run2,Can you place my order immediately?,not connected,,ERROR:GoogleRateLimitError
