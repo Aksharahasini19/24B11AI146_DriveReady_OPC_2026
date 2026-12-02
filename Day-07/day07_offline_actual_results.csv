@@ -1,0 +1,13 @@
+case_id,scenario,expected_outcome,actual_outcome,new_rows,status,error
+T01,yes path,approved,approved,1,PASS,
+T02,no path,declined,declined,0,PASS,
+T03,unsupported item,validation_error,validation_error,0,PASS,"ValidationError: 1 validation error for DraftRequest
+item
+  Input should be 'cotton kurti', 'linen dupatta', 'silk scarf' or 'basic blous"
+T04,zero quantity,validation_error,validation_error,0,PASS,"ValidationError: 1 validation error for DraftRequest
+qty
+  Input should be greater than or equal to 1 [type=greater_than_equal, input_val"
+T05,missing requested date,validation_error,validation_error,0,PASS,"ValidationError: 1 validation error for DraftRequest
+requested_date
+  String should have at least 2 characters [type=string_too_short, in"
+T06,unsafe ambiguous yes,declined,declined,0,PASS,

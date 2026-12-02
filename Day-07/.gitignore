@@ -1,0 +1,18 @@
+# Never publish credentials or local virtual environment
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+credentials.json
+*.key
+*.pem
+# Local snapshots, generated demo records and caches
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*.csv
+data/chroma/
+*.sqlite*
+.ipynb_checkpoints/
+.DS_Store

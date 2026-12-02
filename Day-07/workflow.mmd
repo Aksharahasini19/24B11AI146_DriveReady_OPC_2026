@@ -1,0 +1,7 @@
+flowchart TD
+    A([START]) --> S[Sales & Support: Pydantic draft + Python price]
+    S --> H{{Owner approval: interrupt()}}
+    H -->|exact yes| O[Operations: validate + save demo draft]
+    H -->|no or anything else| D[Decline: no file write]
+    O --> E([END])
+    D --> E

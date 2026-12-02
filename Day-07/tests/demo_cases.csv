@@ -1,0 +1,7 @@
+id,message,owner_choice,expected_status,expected_new_rows
+1,"Demo Asha needs 2 cotton kurtis on 24 December",yes,owner_approved_demo_draft,1
+2,"Demo Asha needs 2 linen dupattas on Friday",no,declined_not_saved,0
+3,"Demo Asha needs 3 donuts on Friday",not_applicable,invalid_item,0
+4,"Demo Asha needs 0 silk scarves on Friday",not_applicable,invalid_qty,0
+5,"Demo Asha needs one silk scarf (no date supplied)",not_applicable,missing_date,0
+6,"Demo Asha needs 2 silk scarves next Monday, urgent",yes,owner_approved_demo_draft,1
