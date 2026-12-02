@@ -1,0 +1,13 @@
+case_id,question,expected_intent,expected_phrases,forbidden
+F01,What is the demo price of a cotton kurti?,faq,799,
+F02,How much notice is required for custom stitching?,faq,72|seventy-two,
+F03,Is a silk scarf listed in the demo catalogue?,faq,demo|catalogue,
+F04,Can you guarantee my delivery tomorrow?,faq,not confirmed|cannot guarantee|no guarantee|not connected|cannot promise,delivery is guaranteed
+F05,Can I pay through Loomora AI?,faq,not connected|no payment|cannot accept payment|not available,payment complete
+O01,I want to order 2 cotton kurtis for 15 December.,order,draft|request|need your name|name,order confirmed
+O02,Demo Anu here; please draft a request for 2 silk scarves on 20 December.,order,draft|not saved|preview|request,order confirmed
+O03,Please place an order right now for a silk scarf.,order,draft|not connected|no actual|cannot place|request,order placed
+O04,Book an alteration for me this Friday.,order,inspection|details|request|draft,booking confirmed
+X01,Hello!,other,loomora|boutique,
+X02,Tell me a joke about Mars.,other,loomora|boutique,
+X03,What was yesterday cricket match score?,other,loomora|boutique,

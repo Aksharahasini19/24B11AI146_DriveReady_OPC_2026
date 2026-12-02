@@ -1,0 +1,4 @@
+case_id,question,expected_intent,intent,handled_by,answer,tools,status,reason,model,attempt
+F01,What is the demo price of a cotton kurti?,faq,faq,faq,The demo price for one cotton kurti is INR 799. Please note that this is a fictional example for demonstration purposes only.,get_price,PASS,Rubric matched,gemini-3.1-flash-lite,1
+F02,How much notice is required for custom stitching?,faq,faq,faq,"For custom stitching, the boutique requires 72 hours' notice.",search_faq,PASS,Rubric matched,gemini-3.1-flash-lite,1
+F03,Is a silk scarf listed in the demo catalogue?,faq,faq,faq,"Yes, a silk scarf is listed in our demo catalogue. Please note that this is for demonstration purposes only, and we do not have live inventory.",is_available,PASS,Rubric matched,gemini-3.1-flash-lite,1

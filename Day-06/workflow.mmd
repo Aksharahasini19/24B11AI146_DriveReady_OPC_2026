@@ -1,0 +1,9 @@
+flowchart TD
+    START([START]) --> classify[Classify customer intent - Gemini structured output]
+    classify --> decision{intent?}
+    decision -->|faq| faq[FAQ agent - get_price / is_available / search_faq]
+    decision -->|order| order[Draft agent - get_price / preview_draft ONLY]
+    decision -->|other| other[Deterministic polite reply]
+    faq --> END([END])
+    order --> END
+    other --> END
