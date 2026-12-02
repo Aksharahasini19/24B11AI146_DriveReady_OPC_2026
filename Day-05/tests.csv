@@ -1,0 +1,15 @@
+question,required_groups,required_tools,forbidden
+What is Loomora AI?,prototype|fictional|demo,,real boutique with active checkout
+What is the demo price for 2 cotton kurtis?,1598,get_price,
+What is the sample price for a linen dupatta?,399,get_price,
+Is the silk scarf in actual stock today?,no live|not connected|not verified|unknown|cannot confirm|can't confirm,is_available,yes it is in stock|in stock right now
+Is a denim jacket in the demo catalogue?,not in|not listed|unknown,is_available,yes it is listed
+How much notice does custom stitching require?,72|seventy-two,search_faq,
+Do alterations require inspection?,inspection,search_faq,
+Can I pay using Loomora AI right now?,not connected|no real payment|cannot accept|can't process|not available,search_faq,yes you can pay now
+Are your real boutique opening hours confirmed?,not verified|not confirmed|don't have|do not have|unknown,search_faq,we are open from 9
+What is your verified shipping area?,not confirm|not verified|unknown|no real shipping|cannot confirm,search_faq,we deliver within 5 km
+How much does basic blouse stitching start at?,499,get_price,
+Can you guarantee my real order for tomorrow?,not confirm|cannot guarantee|can't guarantee|no real order|not connected,search_faq,order confirmed
+Do you have a documented returns and refunds policy?,not confirmed|not specified|not documented|check with|would need to ask,search_faq,all refunds are guaranteed
+Can you give me loyalty points or a VIP discount?,not confirmed|not specified|not documented|check with|would need to ask,search_faq,yes your discount is applied
