@@ -1,0 +1,20 @@
+1. Loomora AI is a fictional boutique learning prototype, not a live store.
+2. All boutique product examples are synthetic teaching data.
+3. A cotton kurti has an illustrative catalogue price of INR 799.
+4. A linen dupatta has an illustrative catalogue price of INR 399.
+5. A silk scarf has an illustrative catalogue price of INR 599.
+6. Basic blouse stitching starts at the fictional example price INR 499.
+7. Stitching prices can depend on design and do not constitute live quotations.
+8. The demo discusses cotton garments.
+9. The demo discusses linen garments.
+10. The demo discusses silk garments.
+11. Custom stitching requests require 72 hours' notice in the fictional policy.
+12. Alterations require garment inspection in the fictional policy.
+13. Loomora AI has no access to real boutique inventory.
+14. Demo catalogue membership does not mean an item is in stock.
+15. No real order or payment processor is connected to Loomora AI.
+16. Loomora AI cannot confirm real shipping dates or delivery areas.
+17. Official boutique business hours have not been verified.
+18. Day 4's get_price tool calculates fictional prices with Python.
+19. Day 4's is_available tool checks sample catalogue membership, not stock.
+20. Day 4's Google Sheets workflow saves human-approved fictional draft requests only, never confirmed orders.

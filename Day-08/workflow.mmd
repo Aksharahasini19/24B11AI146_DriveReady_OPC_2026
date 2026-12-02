@@ -1,0 +1,12 @@
+flowchart TD
+  A([START]) --> S[Supervisor]
+  S -->|customer message| SA[Sales & Support]
+  S -->|Owner: marketing request| M[Marketing: draft only]
+  SA --> S
+  M --> S
+  S -->|complete draft| H{{Owner interrupt: approve?}}
+  H -->|yes| O[Operations: record demo & invoice preview]
+  H -->|no/unclear| D[Decline: no save]
+  O --> S
+  D --> S
+  S -->|FINISH| E([END])

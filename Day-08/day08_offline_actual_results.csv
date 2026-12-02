@@ -1,0 +1,7 @@
+case_id,scenario,expected,status
+T01,Customer FAQ → sales only,sales,PASS
+T02,Owner marketing → draft only,marketing,PASS
+T03,Complete request pauses before write,interrupt,PASS
+T04,Owner no → decline; no write,decline,PASS
+T05,Owner yes → operations; one row,operations,PASS
+T06,Ambiguous approval declines; no extra row,decline,PASS
