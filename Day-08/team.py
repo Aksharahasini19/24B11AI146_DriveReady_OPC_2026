@@ -11,6 +11,7 @@ from pydantic import BaseModel, Field
 from langgraph.graph import StateGraph, START, END
 from langgraph.checkpoint.memory import InMemorySaver
 from agents import owner_approval, decline
+from tools import local_price_reply
 
 log=logging.getLogger("team")
 
@@ -47,6 +48,14 @@ def choose_next(state, decider=None):
         return ("operations","complete draft needs owner approval") if state.get("draft") else ("FINISH","sales answered or requested missing details")
     owner=state.get("message","").lstrip().casefold().startswith("owner:")
     default="marketing" if owner else "sales"
+    # An Owner:-prefixed message is a demo-only routing signal, not real authentication.
+    # Marketing can only prepare draft copy, so no LLM is needed for this first route.
+    # Avoids a 503/504 in the supervisor before Marketing even runs.
+    if owner:
+        return "marketing", "Owner-prefixed marketing DRAFT request; safe deterministic route"
+    # Skip a redundant supervisor API call for an exact, validated price lookup.
+    if not owner and local_price_reply(state.get("message", "")) is not None:
+        return "sales", "simple demo catalogue price; deterministic safe route"
     if decider is None:
         return default,"deterministic initial route (offline)"
     summary={"message":state["message"],"done":done,"has_draft":bool(state.get("draft"))}

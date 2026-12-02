@@ -218,6 +218,31 @@ def make_sales_tools():
 
     return [get_price,is_available,search_faq]
 
+def local_price_reply(message: str) -> str | None:
+    """Answer ONLY unambiguous simple fictional catalogue-price questions.
+
+    No model calls and no side effects. Other queries go through the AI agent,
+    including requests that might require owner approval.
+    """
+    expression = (
+        r"\s*(?:what(?:\s+is|'s)\s+the\s+price\s+of|price\s+of|"
+        r"how\s+much\s+(?:for|are))\s+"
+        r"(?:(?P<qty>\d{1,2})\s+)?(?P<item>[a-zA-Z -]+?)\s*[?.!]?\s*"
+    )
+    match = re.fullmatch(expression, message, flags=re.IGNORECASE)
+    if not match:
+        return None
+    item = canonical_item(match.group("item").strip())
+    if item not in CATALOGUE:
+        return None
+    qty = int(match.group("qty") or 1)
+    if not 1 <= qty <= 50:
+        return None
+    total = CATALOGUE[item] * qty
+    return (f"Fictional Loomora demo price: {qty} x {item} = INR {total}. "
+            "Not a real quotation or live-stock confirmation.")
+
+
 def make_model(temperature: float = 0.0):
     from dotenv import load_dotenv
     from langchain_google_genai import ChatGoogleGenerativeAI
@@ -227,4 +252,4 @@ def make_model(temperature: float = 0.0):
         raise RuntimeError("Missing GEMINI_API_KEY in private .env (never commit this file).")
     return ChatGoogleGenerativeAI(model=os.environ.get("GEMINI_MODEL", MODEL),
                                   google_api_key=key, temperature=temperature,
-                                  max_retries=0,timeout=45)
+                                  max_retries=2,timeout=75)

@@ -32,3 +32,9 @@ Run `python -m pytest -q` and `python run_offline_demo.py` locally. Save the gen
 ## Observed local tests — 2 December 2026
 
 The Windows VS Code run had **18 passing pytest tests** and **6/6 passing offline supervisor tests**. The local price and recursion-limit exercises passed. A live Gemini supervisor correctly routed a pricing request to Sales, but the Sales answer hit a `504 Gateway Timeout` and remains **unverified**. See `EXPERIMENT_RESULTS.md` and the actual `day08_offline_actual_results.csv`. This repository intentionally excludes private API keys and locally recorded demo drafts.
+
+## Final Day 08 fix — verified 2 December 2026
+
+The final patch adds safe local routes for known catalogue prices and owner-requested product captions, safe Gemini text-block extraction, and bounded retry settings. On Windows VS Code, **25 pytest tests passed in 2.13 seconds**. The six original offline supervisor cases remained PASS. The terminal also demonstrated a clean *offline template* Marketing draft, and earlier a live owner-approved fictional Operations draft. Read `EXPERIMENT_RESULTS.md` for the distinction between offline tests and live Gemini service availability.
+
+**No source code in this repository contains a key.** `.env`, local approved-demo customer records, and logs are intentionally excluded.
