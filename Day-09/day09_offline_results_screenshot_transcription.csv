@@ -1,0 +1,10 @@
+case_id,scenario,observed,status
+T01,Customer cannot impersonate owner,PASS,PASS
+T02,Known owner can request draft only,PASS,PASS
+T03,Only owner id matches,PASS,PASS
+T04,Approval callback validates,PASS,PASS
+T05,Malformed callback rejected,PASS,PASS
+T06,Google Sheet disabled by default,PASS,PASS
+T07,Gmail disabled by default,PASS,PASS
+T08,Explicitly approved adapter writes one local demo row,PASS,PASS
+T09,Repeat approved request causes no second write,PASS,PASS
